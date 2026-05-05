@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:stretchColumns="1">
+
+    <!-- Row 1 -->
+    <TableRow>
+        <TextView
+            android:text="Name"
+            android:padding="8dp"/>
+
+        <EditText
+            android:hint="Enter name"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <!-- Row 2 -->
+    <TableRow>
+        <TextView
+            android:text="Email"
+            android:padding="8dp"/>
+
+        <EditText
+            android:hint="Enter email"
+            android:inputType="textEmailAddress"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <!-- Row 3 -->
+    <TableRow>
+        <TextView
+            android:text="Password"
+            android:padding="8dp"/>
+
+        <EditText
+            android:hint="Enter password"
+            android:inputType="textPassword"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <!-- Row 4 (Button centered) -->
+    <TableRow
+        android:layout_span="2"
+        android:gravity="center">
+
+        <Button
+            android:text="Register"/>
+    </TableRow>
+
+</TableLayout>

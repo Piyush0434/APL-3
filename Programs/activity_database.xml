@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Database Demo"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Input Field -->
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Name"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Insert Button -->
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Insert Data"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- View Button -->
+    <Button
+        android:id="@+id/btnView"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="View Data"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Result Box -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data will appear here"
+        android:padding="15dp"
+        android:background="#EAEAEA"
+        android:textSize="16sp"/>
+
+</LinearLayout>
